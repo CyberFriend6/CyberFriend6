@@ -1,3 +1,6 @@
+<img width="1584" height="396" alt="image" src="https://github.com/user-attachments/assets/b7f0a06b-6d7d-42cf-b82c-1a9502cb81e8" />
+
+
 
 # Sit L. (Eric) 👷
 
