@@ -13,7 +13,7 @@ I am currently looking for opportunities in either I.T. or software development.
   
 
 <a href="https://devforum.roblox.com/u/DemonKingLosi">
-  <img alt="MY RBX Dev" title="This is my Roblox Developer Profile" src="https://custom-icon-badges.demolab.com/badge/RBX-Developer-blue.svg?logo=rbxuno">
+  <img alt="MY RBX Dev" title="This is my Roblox Forum Profile" src="https://custom-icon-badges.demolab.com/badge/RBX-Developer-blue.svg?logo=rbxuno">
 </a>
 
 </p>
