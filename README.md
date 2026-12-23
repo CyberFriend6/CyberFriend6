@@ -8,7 +8,7 @@
 
 **`I.T.`** **`Software Engineering`** **`Game Development`** **`AI`** 
 
-I am currently looking for opportunities in either I.T. or software development. I know how to program in C++, Java, Python and Lua. I like to develop games on my own free time :)
+I am currently looking for opportunities in either I.T. or software development. I know how to program in C++, Java, Python and Lua. I like to develop games on my own free time.
 <p align="left">
   
 
